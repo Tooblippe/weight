@@ -1,6 +1,6 @@
 [project]
 name = "weight"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Python library for weight tracking and conversion"
 requires-python = ">=3.14"
 dependencies = []
